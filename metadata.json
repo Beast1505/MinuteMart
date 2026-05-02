@@ -1,0 +1,8 @@
+{
+  "name": "MinuteMart - Rapid Groceries",
+  "description": "A high-performance quick commerce application replica inspired by Blinkit, featuring AI-powered shopping assistance, real-time cart management, and a clean yellow-themed UI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
